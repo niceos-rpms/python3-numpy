@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-numpy",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.4.0-1",
+        "old": "2.4.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-numpy",
+        "old": "python3-numpy"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.4.0",
+        "old": "2.4.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "numpy-2.4.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b",
+      "exists_in_core": true,
+      "new_sha256": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b",
+      "old_lock_sha256": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b"
+    },
+    "spec_file": "python3-numpy.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-numpy",
+  "run_id": "20260427T175349Z"
+}

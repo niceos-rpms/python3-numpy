@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-numpy:python3-numpy:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cython3",
+      "lapack-devel",
+      "python3-devel",
+      "python3-setuptools",
+      "unzip"
+    ],
+    "Requires": [
+      "lapack",
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/numpy@2.4.0",
+    "purl_rpm": "pkg:rpm/python3-numpy@2.4.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "numpy",
+      "version": "2.4.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5a8f3c4e54e514a4c736f1bc43bf337f69ed75526c9935b062b7bd8aa0ccf3b8",
+  "metadata_format": 2,
+  "package_dir": "python3-numpy",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-numpy.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "numpy-2.4.0.tar.gz",
+        "gost12": "9ed3004ec80a60cc904fbb2e04f705f8297b6d41ac4f2655d7262c8007cc95fa",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "numpy-2.4.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/n/numpy/numpy-2.4.0.tar.gz",
+        "sha256": "6e504f7b16118198f138ef31ba24d985b124c2c469fe8467007cf30fd992f934",
+        "size": 20685720,
+        "token": "https://files.pythonhosted.org/packages/source/n/numpy/numpy-2.4.0.tar.gz",
+        "wanted": "numpy-2.4.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.4.0-1",
+    "gost12": "2364446808e1d70fd43c692887ad48aae13ff7d7437e2e2e7e7898e96dc7da21",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "name_tag": "python3-numpy",
+    "preprocessed_sha256": "74ba6078d0dd092e7240c271e398c2425c2403d9f6ee08150cc28654644f738d",
+    "release": "1",
+    "sha256": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b",
+    "summary": "Fundamental array computing library for Python 3",
+    "url": "https://pypi.python.org/pypi/numpy",
+    "version": "2.4.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}

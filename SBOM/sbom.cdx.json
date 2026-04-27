@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/numpy"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ],
+      "name": "python3-numpy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-numpy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a8f3c4e54e514a4c736f1bc43bf337f69ed75526c9935b062b7bd8aa0ccf3b8"
+        }
+      ],
+      "purl": "pkg:rpm/python3-numpy@2.4.0-1",
+      "type": "library",
+      "version": "2.4.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6e504f7b16118198f138ef31ba24d985b124c2c469fe8467007cf30fd992f934"
+        }
+      ],
+      "name": "numpy-2.4.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/n/numpy/numpy-2.4.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "numpy-2.4.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "numpy",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-numpy"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-numpy"
+        }
+      ],
+      "purl": "pkg:pypi/numpy@2.4.0",
+      "type": "library",
+      "version": "2.4.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/numpy"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ],
+      "name": "python3-numpy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-numpy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a8f3c4e54e514a4c736f1bc43bf337f69ed75526c9935b062b7bd8aa0ccf3b8"
+        }
+      ],
+      "purl": "pkg:rpm/python3-numpy@2.4.0-1",
+      "type": "library",
+      "version": "2.4.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

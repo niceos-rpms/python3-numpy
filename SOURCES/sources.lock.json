@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "numpy-2.4.0.tar.gz",
+      "gost12": "9ed3004ec80a60cc904fbb2e04f705f8297b6d41ac4f2655d7262c8007cc95fa",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "numpy-2.4.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/n/numpy/numpy-2.4.0.tar.gz",
+      "sha256": "6e504f7b16118198f138ef31ba24d985b124c2c469fe8467007cf30fd992f934",
+      "size": 20685720,
+      "token": "https://files.pythonhosted.org/packages/source/n/numpy/numpy-2.4.0.tar.gz",
+      "wanted": "numpy-2.4.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-numpy",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.4.0-1",
+    "name": "python3-numpy",
+    "release": "1",
+    "version": "2.4.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-numpy.spec",
+    "gost12": "2364446808e1d70fd43c692887ad48aae13ff7d7437e2e2e7e7898e96dc7da21",
+    "preprocessed_sha256": "74ba6078d0dd092e7240c271e398c2425c2403d9f6ee08150cc28654644f738d",
+    "sha256": "9251bae506668f68843427fde93ba4668ac2126efcbac6e665f8cc654499406b"
+  }
+}
